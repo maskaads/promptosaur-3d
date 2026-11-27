@@ -1,0 +1,29 @@
+{
+  "assets": [
+    {
+      "id": "ship_brig",
+      "path": "assets/ships/brig/brig.fbx",
+      "what": "two-mast sailing brig, hero ship, sails and rigging as separate meshes",
+      "height_m": 28,
+      "units": "cm in file, import scale 0.01",
+      "pivot": "center of the keel, Z up",
+      "engine": "Blender, Unreal",
+      "license": "Fab Standard License",
+      "source": "https://www.fab.com/listings/<listing-id>",
+      "issues": "sail cloth has no back faces; flags need a wind setup",
+      "materials": "PBR, 4K, metal-roughness"
+    },
+    {
+      "id": "lighthouse_cliff",
+      "path": "assets/lighthouse/lighthouse.blend",
+      "what": "stone lighthouse with lamp room, emissive lamp material named LampGlass",
+      "height_m": 32,
+      "units": "m",
+      "pivot": "base center",
+      "engine": "Blender",
+      "license": "CC-BY 4.0",
+      "source": "https://sketchfab.com/3d-models/<model-id>",
+      "issues": "credit the author in the video description"
+    }
+  ]
+}

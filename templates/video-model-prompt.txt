@@ -1,0 +1,7 @@
+The attached video is a layout guide. Follow its camera move, framing and timing exactly; do not add cuts or new camera moves.
+Colours are labels, not looks:
+- <colour 1> = <what it is, material, state>
+- <colour 2> = <...>
+- <colour 3> = <...>
+Events: <what happens at which second, for example "one lightning strike at second 11 that lights the cliff">.
+Look: photoreal, <time of day>, <weather>, <lens feel, for example "35 mm, slight motion blur">. No text, no logos, no cuts.

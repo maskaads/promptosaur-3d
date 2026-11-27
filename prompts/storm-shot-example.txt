@@ -1,0 +1,7 @@
+Example brief in the two-paragraph form used in the video (one paragraph for the scene, one for the camera). It is not the exact prompt from the test.
+
+A 20-second shot, 1920x1080, 24 fps, with sound. A two-mast wooden sailing ship fights a storm at night. Heavy rain, a rough sea with foam on the crests, low clouds. A stone lighthouse stands on a black cliff on the left; its lamp is off. At second 11 one lightning strike lights the cliff and the lighthouse lamp comes on; the thunder follows a moment later. Warm light in the stern windows and two lanterns on deck.
+
+One continuous camera move, no cuts. Start low over the water, a wave rolls past the lens. Catch the ship from behind and glide up and over the deck at mast height. The lightning reveals the lighthouse ahead. End wide and high, the ship small against the sea, the lighthouse lamp burning.
+
+Read cgi-shot.md first and follow it.

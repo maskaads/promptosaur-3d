@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Cost of the same 20-second CGI shot: low effort $7, high $25, max $134, Ultracode $1,440, draft plus video model $23.">
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#2B2442" stroke-width="1"/></pattern>
+<radialGradient id="glow" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#7C4DFF" stop-opacity="0.2"/><stop offset="1" stop-color="#0C0916" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="0.55" stop-color="#0C0916" stop-opacity="0"/><stop offset="1" stop-color="#0C0916" stop-opacity="0.95"/></radialGradient>
+<path id="spark" d="M0-10C1.2-2.4 2.4-1.2 10 0C2.4 1.2 1.2 2.4 0 10C-1.2 2.4-2.4 1.2-10 0C-2.4-1.2-1.2-2.4 0-10Z"/>
+</defs>
+<style>
+@keyframes k1 {0%,4.50% {opacity:0;transform:translateX(-24px)} 10.50%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateX(-24px)}}
+@keyframes k2 {0%,6.00% {transform:scaleX(0)} 13.00%,95.50% {transform:scaleX(1)} 98.50%,100% {transform:scaleX(0)}}
+@keyframes k3 {0%,10.00% {opacity:0} 15.00%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k4 {0%,8.00% {opacity:0;transform:translateX(-24px)} 14.00%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateX(-24px)}}
+@keyframes k5 {0%,9.50% {transform:scaleX(0)} 16.50%,95.50% {transform:scaleX(1)} 98.50%,100% {transform:scaleX(0)}}
+@keyframes k6 {0%,13.50% {opacity:0} 18.50%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k7 {0%,11.50% {opacity:0;transform:translateX(-24px)} 17.50%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateX(-24px)}}
+@keyframes k8 {0%,13.00% {transform:scaleX(0)} 20.00%,95.50% {transform:scaleX(1)} 98.50%,100% {transform:scaleX(0)}}
+@keyframes k9 {0%,17.00% {opacity:0} 22.00%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k10 {0%,15.00% {opacity:0;transform:translateX(-24px)} 21.00%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateX(-24px)}}
+@keyframes k11 {0%,16.50% {transform:scaleX(0)} 32.50%,95.50% {transform:scaleX(1)} 98.50%,100% {transform:scaleX(0)}}
+@keyframes k12 {0%,27.00% {opacity:0} 32.00%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k13 {0%,18.50% {opacity:0;transform:translateX(-24px)} 24.50%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateX(-24px)}}
+@keyframes k14 {0%,20.00% {transform:scaleX(0)} 27.00%,95.50% {transform:scaleX(1)} 98.50%,100% {transform:scaleX(0)}}
+@keyframes k15 {0%,24.00% {opacity:0} 29.00%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k16 {0%,43.00% {opacity:0} 49.00%,95.50% {opacity:1} 98.50%,100% {opacity:0}}
+@keyframes k17 {0%,49.00% {opacity:0;transform:translateY(16px)} 56.00%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateY(16px)}}
+@keyframes k18 {0%,56.00% {opacity:0;transform:translateY(12px)} 63.00%,95.50% {opacity:1;transform:none} 98.50%,100% {opacity:0;transform:translateY(12px)}}
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="1280" height="640" fill="#0C0916"/>
+<rect width="1280" height="640" fill="url(#grid)" opacity="0.55"/>
+<rect width="1280" height="640" fill="url(#glow)"/>
+<rect width="1280" height="640" fill="url(#vig)"/>
+<g transform="translate(56 52)"><rect x="-16" y="-16" width="32" height="32" rx="8" fill="#241C3E" stroke="#4A3B80"/><use href="#spark" fill="#9B7BFF" transform="scale(.9)"/><text x="30" y="6" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="700" fill="#F4F1EA">promptosaur</text></g>
+<text x="1224" y="58" text-anchor="end" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="14" fill="#7D72A3">one shot · five ways · API prices</text>
+<text x="640" y="118" text-anchor="middle" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="600" fill="#B8AED6">A ship in a storm at night, 20 seconds, one camera move</text>
+<g style="animation:k1 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="372" y="188" text-anchor="end" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#F4F1EA">Low effort</text></g>
+<rect x="400" y="166" width="6.0" height="30" rx="6" fill="#9B7BFF" style="transform-origin:left center;animation:k2 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k3 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="422" y="188" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="20" fill="#B8AED6">$7 · 20 min</text></g>
+<g style="animation:k4 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="372" y="262" text-anchor="end" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#F4F1EA">High effort</text></g>
+<rect x="400" y="240" width="13.2" height="30" rx="6" fill="#9B7BFF" style="transform-origin:left center;animation:k5 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k6 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="429" y="262" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="20" fill="#B8AED6">$25 · 1 h</text></g>
+<g style="animation:k7 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="372" y="336" text-anchor="end" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#F4F1EA">Max effort</text></g>
+<rect x="400" y="314" width="70.7" height="30" rx="6" fill="#9B7BFF" style="transform-origin:left center;animation:k8 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k9 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="487" y="336" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="20" fill="#B8AED6">$134 · 2 h 10 min</text></g>
+<g style="animation:k10 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="372" y="410" text-anchor="end" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#F4F1EA">Ultracode, 55 agents</text></g>
+<rect x="400" y="388" width="760.0" height="30" rx="6" fill="#7C4DFF" style="transform-origin:left center;animation:k11 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k12 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="1144" y="410" text-anchor="end" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="20" font-weight="700" fill="#14101F">$1,440 · 13 h</text></g>
+<g style="animation:k13 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="372" y="484" text-anchor="end" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#FFD23F">Draft + video model</text></g>
+<rect x="400" y="462" width="12.1" height="30" rx="6" fill="#FFD23F" style="transform-origin:left center;animation:k14 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k15 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="428" y="484" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="20" fill="#FFD23F">$23 · under 1 h</text></g>
+<rect x="60" y="442" width="1160" height="68" rx="14" fill="none" stroke="#FFD23F" stroke-width="2" style="animation:k16 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"/>
+<g style="animation:k17 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="640" y="560" text-anchor="middle" style="font-family:'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#F4F1EA">The same 20-second shot. The $23 one looks filmed.</text></g>
+<g style="animation:k18 10.0s cubic-bezier(.16,1,.3,1) infinite both;transform-box:fill-box;"><text x="640" y="598" text-anchor="middle" style="font-family:'JetBrains Mono','SFMono-Regular',Consolas,Menlo,monospace" font-size="18" fill="#9A8FC2">cgi-shot.md: route, library, blockout, light, camera, render, review</text></g>
+</svg>
